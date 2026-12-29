@@ -1,0 +1,15 @@
+{
+  "rows": 4000,
+  "columns": 15,
+  "missing_values": 0,
+  "overall_conversion_rate_pct": 68.0,
+  "best_channel": "Referral",
+  "best_channel_conversion_pct": 77.21,
+  "best_campaign_type": "Conversion",
+  "best_type_conversion_pct": 87.07,
+  "overall_roas": 1.34,
+  "converted_median_dwell_mins": 5.29,
+  "non_converted_median_dwell_mins": 3.75,
+  "channel_chi2_p": 1.0682087659127108e-15,
+  "dwell_mannwhitney_p": 1.3422713132993883e-66
+}
